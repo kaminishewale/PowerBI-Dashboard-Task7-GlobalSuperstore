@@ -1,0 +1,5 @@
+Task 7: Power BI Dashboard - Business Insights
+
+1. Top Revenue Category: The Technology category generates the highest total sales across all regions, indicating it is the primary driver of revenue for the business.
+2. Regional Profitability: The West region contributes the highest overall profit, demonstrating better operational efficiency and market strength compared to other geographical areas.
+3. Seasonal Profit Trends: The profit trend line reveals noticeable seasonal peaks, suggesting that customer demand and profitability are influenced by specific months or year-end cycles.
